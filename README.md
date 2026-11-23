@@ -1,0 +1,1 @@
+# Visual-Defect-Detection-on-a-Steel-Strip-Production-Line-using-CNNs
