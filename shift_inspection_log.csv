@@ -1,0 +1,5 @@
+Timestamp,Image_Filename,AI_Diagnosis,Confidence_Pct,Financial_Risk_INR,Operator_Action,Production_Line
+2026-12-01 14:38:09,line2_img_01991.png,PITTING,85.1%,4000,PASS,Line 1 & 2
+2026-12-01 14:38:12,line2_img_01991.png,PITTING,85.1%,4000,REJECT,Line 1 & 2
+2026-12-01 14:38:25,img_01144.png,PATCH,96.5%,1500,PASS,Line 1 & 2
+2026-12-02 05:53:44,img_00774.png,PATCH,96.5%,1500,REJECT,Line 1 & 2
